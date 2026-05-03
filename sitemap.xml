@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- Home (en + locale alternates) -->
+  <url>
+    <loc>https://get-vesper.app/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://get-vesper.app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://get-vesper.app/es/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://get-vesper.app/it/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://get-vesper.app/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://get-vesper.app/" />
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://get-vesper.app/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://get-vesper.app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://get-vesper.app/es/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://get-vesper.app/it/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://get-vesper.app/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://get-vesper.app/" />
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://get-vesper.app/it/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://get-vesper.app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://get-vesper.app/es/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://get-vesper.app/it/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://get-vesper.app/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://get-vesper.app/" />
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://get-vesper.app/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://get-vesper.app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://get-vesper.app/es/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://get-vesper.app/it/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://get-vesper.app/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://get-vesper.app/" />
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Privacy -->
+  <url>
+    <loc>https://get-vesper.app/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://get-vesper.app/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://get-vesper.app/es/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://get-vesper.app/it/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://get-vesper.app/pt/privacy.html" />
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://get-vesper.app/es/privacy.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://get-vesper.app/it/privacy.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://get-vesper.app/pt/privacy.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <!-- Terms -->
+  <url>
+    <loc>https://get-vesper.app/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://get-vesper.app/terms.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://get-vesper.app/es/terms.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://get-vesper.app/it/terms.html" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://get-vesper.app/pt/terms.html" />
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://get-vesper.app/es/terms.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://get-vesper.app/it/terms.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://get-vesper.app/pt/terms.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+</urlset>

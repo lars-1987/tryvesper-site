@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Vesper — Las Escrituras, leídas despacio.</title>
+  <meta name="description" content="Una app contemplativa de la Biblia. Lectio divina, un pasaje diario y un diario privado — sin la ansiedad de un feed." />
+  <link rel="canonical" href="https://get-vesper.app/es/" />
+
+  <link rel="alternate" hreflang="en" href="https://get-vesper.app/" />
+  <link rel="alternate" hreflang="es" href="https://get-vesper.app/es/" />
+  <link rel="alternate" hreflang="it" href="https://get-vesper.app/it/" />
+  <link rel="alternate" hreflang="pt" href="https://get-vesper.app/pt/" />
+  <link rel="alternate" hreflang="x-default" href="https://get-vesper.app/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://get-vesper.app/es/" />
+  <meta property="og:title" content="Vesper — Las Escrituras, leídas despacio." />
+  <meta property="og:description" content="Una app contemplativa de la Biblia. Lectio divina, un pasaje diario y un diario privado — sin la ansiedad de un feed." />
+  <meta property="og:image" content="https://get-vesper.app/assets/og.png" />
+  <meta property="og:locale" content="es" />
+  <meta property="og:locale:alternate" content="en" />
+  <meta property="og:locale:alternate" content="it" />
+  <meta property="og:locale:alternate" content="pt" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <meta name="theme-color" content="#1a1d2e" />
+  <link rel="icon" type="image/png" href="/assets/icon.png" />
+  <link rel="apple-touch-icon" href="/assets/icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Cardo:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <a href="/es/" class="nav__brand" aria-label="Vesper inicio">
+      <span class="nav__mark">✦</span>
+      <span class="nav__wordmark">Vesper</span>
+    </a>
+    <nav class="nav__links" aria-label="Principal">
+      <a href="#what">La app</a>
+      <a href="#features">Características</a>
+      <a href="#pricing">Precio</a>
+    </nav>
+    <a class="nav__cta" href="https://apps.apple.com/app/vesper-daily-scripture/id000000000" target="_blank" rel="noopener">
+      Descargar
+    </a>
+  </header>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__sky" aria-hidden="true"></div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow reveal" data-delay="0">Una oración vespertina, en tu bolsillo</p>
+        <h1 id="hero-title" class="hero__title reveal" data-delay="120">
+          Las Escrituras,<br />
+          <em>leídas&nbsp;despacio.</em>
+        </h1>
+        <p class="hero__lede reveal" data-delay="240">
+          Una app contemplativa de la Biblia. Sin rachas que mantener, sin scroll
+          infinito — solo unos minutos de quietud con el texto, cada día.
+        </p>
+        <div class="hero__cta reveal" data-delay="360">
+          <a class="btn btn--primary btn--lg" href="https://apps.apple.com/app/vesper-daily-scripture/id000000000" target="_blank" rel="noopener">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M11.07 7.91c.02-2.13 1.74-3.16 1.82-3.21-.99-1.45-2.54-1.65-3.09-1.67-1.31-.13-2.55.77-3.22.77-.67 0-1.69-.75-2.78-.73-1.43.02-2.74.83-3.48 2.11-1.49 2.58-.38 6.4 1.07 8.5.71 1.03 1.55 2.18 2.65 2.14 1.07-.04 1.47-.69 2.76-.69 1.29 0 1.65.69 2.78.67 1.15-.02 1.87-1.04 2.57-2.07.81-1.19 1.14-2.34 1.16-2.4-.03-.01-2.22-.85-2.24-3.42zM9.06 1.94c.59-.71 1-1.71.89-2.7-.86.04-1.91.57-2.52 1.28-.55.62-1.03 1.62-.9 2.6.96.07 1.94-.49 2.53-1.18z"/></svg>
+            <span>Descargar para iPhone</span>
+          </a>
+          <p class="hero__free">Empieza gratis</p>
+        </div>
+      </div>
+
+      <div class="hero__phone reveal" data-delay="500" aria-hidden="true">
+        <div class="phone phone--lg">
+          <div class="phone__notch"></div>
+          <div class="phone__screen phone__screen--dusk">
+            <img src="/screenshots/es/home-3-es.png" alt="Vesper — pasaje de hoy" loading="eager" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="what" class="section section--what">
+    <div class="rule" aria-hidden="true"><span>I</span></div>
+
+    <div class="grid grid--what">
+      <figure class="grid__media reveal-on-scroll" aria-hidden="true">
+        <div class="phone phone--md">
+          <div class="phone__notch"></div>
+          <div class="phone__screen phone__screen--reading">
+            <img src="/screenshots/es/reflect-es.png" alt="Reflexionar — un momento de quietud" loading="lazy" />
+          </div>
+        </div>
+      </figure>
+
+      <div class="grid__copy reveal-on-scroll">
+        <p class="eyebrow">Qué es</p>
+        <h2 class="display">
+          Hecha para la<br /><em>hora entre las cosas.</em>
+        </h2>
+        <p class="prose">
+          Vesper se inspira en la antigua práctica de la <em>lectio divina</em> —
+          una lectura lenta y en cuatro pasos de las Escrituras, usada por monjes
+          y laicos durante siglos.
+        </p>
+        <p class="prose">
+          Te guía por un pasaje, una pregunta, un momento para reflexionar y un
+          lugar donde escribir. El ritmo lo marca un temporizador silencioso;
+          las opciones son pocas a propósito. No hay feed, ni clasificaciones,
+          ni rachas que te llamen de vuelta. Solo el texto, y el tiempo que
+          decidas darle.
+        </p>
+        <p class="quote">
+          “Leer es una práctica de atención.”
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="section section--features">
+    <div class="rule" aria-hidden="true"><span>II</span></div>
+
+    <header class="section__header reveal-on-scroll">
+      <p class="eyebrow">Lo que hay dentro</p>
+      <h2 class="display">
+        Silenciosa <em>por diseño.</em>
+      </h2>
+    </header>
+
+    <div class="features">
+      <article class="feature reveal-on-scroll">
+        <span class="feature__glyph" aria-hidden="true">✦</span>
+        <h3 class="feature__title">Lectio divina, suavemente cronometrada</h3>
+        <p class="feature__body">
+          Leer, reflexionar, responder, reposar. Cada fase la marca una
+          respiración, no un cronómetro — y puedes avanzar cuando quieras.
+        </p>
+      </article>
+
+      <article class="feature reveal-on-scroll">
+        <span class="feature__glyph" aria-hidden="true">✧</span>
+        <h3 class="feature__title">Un pasaje elegido para ti</h3>
+        <p class="feature__body">
+          Una biblioteca pequeña y cuidada — padres de la Iglesia, salmos
+          de consuelo, narraciones del evangelio. Sin paradoja de elección.
+        </p>
+      </article>
+
+      <article class="feature reveal-on-scroll">
+        <span class="feature__glyph" aria-hidden="true">✦</span>
+        <h3 class="feature__title">Un diario que sigue siendo tuyo</h3>
+        <p class="feature__body">
+          Tus reflexiones se guardan solo en tu dispositivo. Sin nube, sin
+          sincronización, sin analizar lo que escribes — solo si la app funciona.
+        </p>
+      </article>
+
+      <article class="feature reveal-on-scroll">
+        <span class="feature__glyph" aria-hidden="true">✧</span>
+        <h3 class="feature__title">Un cielo que acompaña al día</h3>
+        <p class="feature__body">
+          La interfaz cambia suavemente con la hora — alba, mediodía, hora
+          dorada, ocaso. Un pequeño recordatorio de que el día es tuyo.
+        </p>
+      </article>
+    </div>
+
+    <figure class="features__media reveal-on-scroll" aria-hidden="true">
+      <div class="phone phone--md">
+        <div class="phone__notch"></div>
+        <div class="phone__screen phone__screen--features">
+          <img src="/screenshots/es/share-es.png" alt="Comparte un versículo con el cielo de la hora" loading="lazy" />
+        </div>
+      </div>
+    </figure>
+  </section>
+
+  <section id="pricing" class="section section--pricing">
+    <div class="rule" aria-hidden="true"><span>III</span></div>
+
+    <header class="section__header reveal-on-scroll">
+      <p class="eyebrow">Membresía</p>
+      <h2 class="display">
+        Pruébala gratis<br /><em>una semana.</em>
+      </h2>
+      <p class="prose prose--centered">
+        Después de la prueba, elige el ritmo que mejor te acompañe.
+      </p>
+    </header>
+
+    <div class="pricing reveal-on-scroll">
+      <article class="plan">
+        <h3 class="plan__name">Semanal</h3>
+        <p class="plan__price">
+          <span class="plan__currency">$</span><span class="plan__amount">1.99</span>
+        </p>
+        <p class="plan__cadence">por&nbsp;semana</p>
+        <p class="plan__note">Para una etapa — Cuaresma, Adviento, o un tramo de quietud.</p>
+        <ul class="plan__included">
+          <li>Práctica diaria completa</li>
+          <li>Planes de lectura</li>
+          <li>Memorización de versículos</li>
+          <li>Comentarios y referencias cruzadas</li>
+        </ul>
+      </article>
+
+      <article class="plan plan--featured">
+        <span class="plan__badge">La más elegida</span>
+        <h3 class="plan__name">Anual</h3>
+        <p class="plan__price">
+          <span class="plan__currency">$</span><span class="plan__amount">29.99</span>
+        </p>
+        <p class="plan__cadence">por&nbsp;año</p>
+        <p class="plan__note">Cerca de $0,58 a la semana. Como permanecen la mayoría.</p>
+        <ul class="plan__included">
+          <li>Todo lo de Semanal</li>
+          <li>Mejor valor — más del 70% de ahorro</li>
+          <li>Un solo precio, un año tranquilo</li>
+        </ul>
+      </article>
+    </div>
+
+    <p class="pricing__fineprint reveal-on-scroll">
+      Todas las compras se realizan a través del App Store. Las suscripciones
+      se renuevan automáticamente hasta que se cancelan en los ajustes de tu
+      Apple ID. <a href="/es/terms.html">Términos</a>
+      <span aria-hidden="true">·</span>
+      <a href="/es/privacy.html">Privacidad</a>
+    </p>
+  </section>
+
+  <section class="closing">
+    <div class="closing__sky" aria-hidden="true"></div>
+    <div class="closing__overlay" aria-hidden="true"></div>
+    <div class="closing__inner reveal-on-scroll">
+      <p class="eyebrow eyebrow--light">Una práctica, no un producto</p>
+      <h2 class="display closing__title">
+        <em>Empieza</em> cuando estés listo.
+      </h2>
+      <a class="btn btn--primary btn--ghost" href="https://apps.apple.com/app/vesper-daily-scripture/id000000000" target="_blank" rel="noopener">
+        Descargar para iPhone
+      </a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__mark" aria-hidden="true">✦</span>
+        <span class="footer__wordmark">Vesper</span>
+        <p class="footer__tag">Las Escrituras, leídas despacio.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Pie">
+        <div>
+          <p class="footer__heading">App</p>
+          <a href="#features">Características</a>
+          <a href="#pricing">Precio</a>
+          <a href="https://apps.apple.com/app/vesper-daily-scripture/id000000000" target="_blank" rel="noopener">App Store</a>
+        </div>
+        <div>
+          <p class="footer__heading">Legal</p>
+          <a href="/es/privacy.html">Política de privacidad</a>
+          <a href="/es/terms.html">Términos de uso</a>
+        </div>
+        <div>
+          <p class="footer__heading">Contacto</p>
+          <a href="mailto:hello@get-vesper.app">hello@get-vesper.app</a>
+        </div>
+      </nav>
+    </div>
+
+    <nav class="footer__lang" aria-label="Idioma">
+      <span class="footer__lang-label">Léelo en</span>
+      <a href="/" hreflang="en" data-lang="en">English</a>
+      <a href="/es/" hreflang="es" data-lang="es" aria-current="true">Español</a>
+      <a href="/it/" hreflang="it" data-lang="it">Italiano</a>
+      <a href="/pt/" hreflang="pt" data-lang="pt">Português</a>
+    </nav>
+
+    <p class="footer__copy">
+      <span aria-hidden="true">✦</span>
+      <span>© 2026 Vesper. Hecho con cuidado.</span>
+    </p>
+  </footer>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>

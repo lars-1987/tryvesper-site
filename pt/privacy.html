@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — Vesper</title>
+  <meta name="description" content="Política de privacidade do Vesper. Seu histórico de leitura, entradas do diário e reflexões ficam no seu dispositivo." />
+  <link rel="canonical" href="https://get-vesper.app/pt/privacy.html" />
+
+  <link rel="alternate" hreflang="en" href="https://get-vesper.app/privacy.html" />
+  <link rel="alternate" hreflang="es" href="https://get-vesper.app/es/privacy.html" />
+  <link rel="alternate" hreflang="it" href="https://get-vesper.app/it/privacy.html" />
+  <link rel="alternate" hreflang="pt" href="https://get-vesper.app/pt/privacy.html" />
+  <link rel="alternate" hreflang="x-default" href="https://get-vesper.app/privacy.html" />
+
+  <meta name="theme-color" content="#1a1d2e" />
+  <link rel="icon" type="image/png" href="/assets/icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Cardo:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="legal">
+    <a href="/pt/" class="legal__back">← Voltar ao Vesper</a>
+    <h1>Política de <em>Privacidade</em></h1>
+    <p class="legal__updated">Última atualização: 1 de maio de 2026</p>
+
+    <p><em>Esta é uma tradução de cortesia. Em caso de divergência, prevalece a <a href="/privacy.html">versão em inglês</a>.</em></p>
+
+    <p>Esta é a política de privacidade do <strong>Vesper</strong> ("o app"), um app iOS publicado por Lars Holmstrom, autônomo em Melbourne, Austrália (ABN: 58 778 326 834).</p>
+    <p>Tentamos escrevê-la em linguagem simples. Se algo não estiver claro, escreva para <a href="mailto:hello@get-vesper.app">hello@get-vesper.app</a>.</p>
+
+    <h2>A versão curta</h2>
+    <p>O Vesper foi feito para manter sua prática espiritual privada.</p>
+    <ul>
+      <li>Seu histórico de leitura, entradas do diário, marcadores, denominação selecionada e planos de leitura ficam <strong>apenas no seu dispositivo</strong>.</li>
+      <li>Não temos um servidor que armazene seu conteúdo. Não conseguimos ler suas entradas do diário.</li>
+      <li>Se você tiver o backup do iCloud ativado para o Vesper, a Apple sincroniza seus dados pela sua própria conta iCloud. Nós não vemos.</li>
+      <li>Usamos duas ferramentas de terceiros — <strong>RevenueCat</strong> (para processar assinaturas) e <strong>PostHog</strong> (para entender o uso agregado do app). Ambas estão descritas abaixo.</li>
+      <li>Não vendemos seus dados. Não exibimos anúncios. Não compartilhamos dados com profissionais de marketing.</li>
+    </ul>
+
+    <h2>O que fica no seu dispositivo</h2>
+    <p>Tudo o que você cria ou com que interage dentro do app:</p>
+    <ul>
+      <li>Versículos lidos, marcados ou destacados</li>
+      <li>Entradas do diário e anotações</li>
+      <li>Sua denominação e preferências de filtro de conteúdo</li>
+      <li>Progresso nos planos de leitura</li>
+      <li>Sequências, estatísticas e configurações locais</li>
+      <li>Downloads de traduções da Bíblia</li>
+    </ul>
+    <p>Essas informações ficam em um banco de dados SQLite no seu dispositivo. São incluídas no backup do iCloud se ele estiver ativado nas configurações do iOS — esse backup é controlado totalmente pela Apple, não por nós.</p>
+
+    <h2>O que sai do seu dispositivo</h2>
+
+    <h3>RevenueCat (gestão de assinaturas)</h3>
+    <p>Usamos o RevenueCat para gerenciar nossas assinaturas. Quando você inicia um teste gratuito ou assina, o RevenueCat recebe:</p>
+    <ul>
+      <li>Um ID de usuário anônimo gerado pelo app</li>
+      <li>O status da sua assinatura, histórico de compras e estado do teste</li>
+      <li>Informações do dispositivo e plataforma (versão do iOS, versão do app, país)</li>
+    </ul>
+    <p>O RevenueCat <strong>não</strong> recebe seu nome, e-mail, dados de pagamento ou qualquer conteúdo do app. A Apple processa seu pagamento — nós nunca vemos seu cartão.</p>
+    <p>Política de privacidade do RevenueCat: <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a></p>
+
+    <h3>PostHog (análise anônima)</h3>
+    <p>Usamos o PostHog para entender como as pessoas usam o app — quais recursos são usados, onde os usuários abandonam o onboarding e se as novas versões são estáveis. O PostHog recebe:</p>
+    <ul>
+      <li>Um ID de dispositivo anônimo gerado pelo app</li>
+      <li>Eventos como visualizações de tela, toques em botões e uso de recursos</li>
+      <li>Informações do dispositivo e plataforma (versão do iOS, modelo, país, idioma)</li>
+      <li>Informações de erros e falhas</li>
+    </ul>
+    <p>O PostHog <strong>não</strong> recebe o conteúdo das suas entradas do diário, os versículos que você lê, sua denominação ou outro conteúdo pessoal. Os eventos são vinculados a um ID de dispositivo aleatório, não ao seu nome ou Apple ID.</p>
+    <p>Política de privacidade do PostHog: <a href="https://posthog.com/privacy">https://posthog.com/privacy</a></p>
+
+    <h3>Apple</h3>
+    <p>Quando você assina, a Apple processa o pagamento e nos informa (via RevenueCat) se a assinatura está ativa. O tratamento do seu pagamento pela Apple é regido pela política de privacidade da própria Apple.</p>
+
+    <h2>O que não fazemos</h2>
+    <ul>
+      <li>Não temos contas de usuário. Não há cadastro, e-mail nem senha.</li>
+      <li>Não coletamos seu nome, e-mail, telefone ou localização.</li>
+      <li>Não rastreamos você em outros apps ou sites.</li>
+      <li>Não vendemos, alugamos nem trocamos dados com ninguém.</li>
+      <li>Não usamos seus dados para treinar modelos de IA.</li>
+      <li>Não exibimos anúncios.</li>
+    </ul>
+
+    <h2>Crianças</h2>
+    <p>O Vesper tem classificação 4+ e contém conteúdo religioso. Ele não coleta intencionalmente nenhuma informação pessoal de ninguém, incluindo crianças. Não há nada para coletar — não há contas.</p>
+
+    <h2>Seus direitos</h2>
+    <p>Como não armazenamos seu conteúdo em servidor, a maioria das solicitações é tratada diretamente no seu dispositivo:</p>
+    <ul>
+      <li><strong>Apagar seus dados:</strong> Desinstale o app. Tudo o que foi salvo localmente é removido. Se você tinha o backup do iCloud ativado, pode apagar o backup do Vesper nas configurações do iCloud.</li>
+      <li><strong>Desativar a análise:</strong> Você pode optar por sair da análise a qualquer momento na tela de Configurações do app.</li>
+      <li><strong>Cancelar uma assinatura:</strong> Gerencie as assinaturas nas configurações do seu Apple ID (Ajustes → [Seu nome] → Assinaturas). O cancelamento é totalmente feito pela Apple.</li>
+    </ul>
+    <p>Se você está na UE, no Reino Unido ou na Califórnia e quer exercer direitos específicos sob o GDPR, UK GDPR ou CCPA — incluindo uma cópia de quaisquer dados que o RevenueCat ou o PostHog mantenham associados ao seu ID anônimo — escreva para <a href="mailto:hello@get-vesper.app">hello@get-vesper.app</a> com seu ID de usuário do RevenueCat ou ID distinto do PostHog (ambos visíveis em Configurações → Sobre, no app). Encaminharemos a solicitação e responderemos em até 30 dias.</p>
+
+    <h2>Segurança</h2>
+    <p>Os dados locais ficam dentro do sandbox iOS do app, protegidos pelo sistema operacional. As chamadas de rede ao RevenueCat e ao PostHog usam HTTPS. Nenhum sistema é perfeito — se descobrirmos uma violação que afete nossos usuários, publicaremos um aviso no nosso site e (quando exigido por lei) notificaremos a OAIC.</p>
+
+    <h2>Alterações nesta política</h2>
+    <p>Se mudarmos algo material, atualizaremos a data de "Última atualização" e publicaremos um aviso no app. O uso continuado após uma alteração significa que você aceita a política atualizada.</p>
+
+    <h2>Contato</h2>
+    <p>
+      Lars Holmstrom, autônomo (ABN: 58 778 326 834)<br />
+      Melbourne, Victoria, Austrália<br />
+      <a href="mailto:hello@get-vesper.app">hello@get-vesper.app</a>
+    </p>
+    <p>Se tiver uma reclamação que não conseguirmos resolver, você pode contatar o Office of the Australian Information Commissioner em <a href="https://www.oaic.gov.au">https://www.oaic.gov.au</a>.</p>
+
+    <nav class="legal__lang" aria-label="Idioma">
+      <span>Leia em:</span>
+      <a href="/privacy.html" hreflang="en">English</a>
+      <a href="/es/privacy.html" hreflang="es">Español</a>
+      <a href="/it/privacy.html" hreflang="it">Italiano</a>
+      <a href="/pt/privacy.html" hreflang="pt" aria-current="true">Português</a>
+    </nav>
+  </main>
+</body>
+</html>
