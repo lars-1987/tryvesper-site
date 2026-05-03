@@ -22,7 +22,7 @@ of the repo, then in **Settings → Pages**:
 - Source: `Deploy from a branch`
 - Branch: `main`
 - Folder: `/vesper-site`
-- Custom domain: `get-vesper.app` (this will pick up the `CNAME` file)
+- Custom domain: `tryvesper.app` (this will pick up the `CNAME` file)
 - Enforce HTTPS: on
 
 GitHub will provision a Let's Encrypt cert against the apex domain.
@@ -32,7 +32,7 @@ GitHub will provision a Let's Encrypt cert against the apex domain.
 Cleaner separation: create a new public repo, push only the contents of this
 folder to it, point Pages at `main` / root.
 
-## DNS for `get-vesper.app`
+## DNS for `tryvesper.app`
 
 At your registrar, add **four A records** at the apex pointing to GitHub's
 Pages IPs:
@@ -75,7 +75,7 @@ vesper-site/
 │   └── icon.png        ← favicon + apple-touch
 ├── privacy-policy.md   ← English source for privacy.html
 ├── terms-of-use.md     ← English source for terms.html
-├── CNAME               ← `get-vesper.app`
+├── CNAME               ← `tryvesper.app`
 ├── .nojekyll           ← disables Jekyll on GitHub Pages
 ├── robots.txt
 └── sitemap.xml         ← all 12 page variants with hreflang alternates

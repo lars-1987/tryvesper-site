@@ -121,4 +121,4 @@ Vesper is distributed through the Apple App Store. You acknowledge:
 
 Lars Holmstrom, sole trader (ABN: 58 778 326 834)
 Melbourne, Victoria, Australia
-**hello@get-vesper.app**
+**hello@tryvesper.app**

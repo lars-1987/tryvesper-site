@@ -4,7 +4,7 @@
 
 This is the privacy policy for **Vesper** ("the app"), an iOS app published by Lars Holmstrom, operating as a sole trader in Melbourne, Australia (ABN: 58 778 326 834).
 
-We've tried to write this in plain English. If anything's unclear, email us at **hello@get-vesper.app**.
+We've tried to write this in plain English. If anything's unclear, email us at **hello@tryvesper.app**.
 
 ## The short version
 
@@ -81,7 +81,7 @@ Because we don't hold your content on a server, most data requests are handled d
 - **Stop analytics:** You can opt out of analytics any time from the app's Settings screen.
 - **Cancel a subscription:** Manage subscriptions in your Apple ID settings (Settings → [Your Name] → Subscriptions). Cancellation is handled entirely by Apple.
 
-If you're in the EU, UK, or California and want to exercise specific rights under GDPR, UK GDPR, or CCPA — including a copy of any data RevenueCat or PostHog holds against your anonymous ID — email **hello@get-vesper.app** with your RevenueCat user ID or PostHog distinct ID (both visible in the app's Settings → About). We'll forward the request and respond within 30 days.
+If you're in the EU, UK, or California and want to exercise specific rights under GDPR, UK GDPR, or CCPA — including a copy of any data RevenueCat or PostHog holds against your anonymous ID — email **hello@tryvesper.app** with your RevenueCat user ID or PostHog distinct ID (both visible in the app's Settings → About). We'll forward the request and respond within 30 days.
 
 ## Security
 
@@ -95,6 +95,6 @@ If we change anything material, we'll update the "Last updated" date and post a 
 
 Lars Holmstrom, sole trader (ABN: 58 778 326 834)
 Melbourne, Victoria, Australia
-**hello@get-vesper.app**
+**hello@tryvesper.app**
 
 If you have a complaint we can't resolve, you can contact the Office of the Australian Information Commissioner at https://www.oaic.gov.au.
